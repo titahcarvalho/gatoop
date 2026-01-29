@@ -1,0 +1,23 @@
+# Godot 4.x
+.import/
+*.import
+.export/
+*.translation
+*.mono/
+*.tmp
+
+# Builds
+bin/
+build/
+
+# Caches
+.cache/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
