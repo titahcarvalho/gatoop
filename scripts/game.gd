@@ -9,7 +9,7 @@ onready var camera_start_position = $camera.position.y
 
 
 var last_platform_is_cloud := false
-var score = 0
+var score := 0
 
 export (Array, PackedScene) var platform_scene
 
@@ -53,6 +53,8 @@ func _physics_process(delta: float) -> void:
 func  delete_object(obstacle):	
 	if obstacle.is_in_group("player"):
 #		get_tree().reload_current_scene()
+		if score > Global.highscore:
+			Global.highscore = score
 		if get_tree().change_scene("res://scenes/title-screen.tscn") != OK:
 			print("Algo deu errado!")
 	elif obstacle.is_in_group("platform") or obstacle.is_in_group("enemies"):	

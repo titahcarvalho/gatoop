@@ -28,7 +28,7 @@ jump_force = 1.0
 [node name="anim" type="AnimatedSprite" parent="."]
 frames = SubResource( 1 )
 animation = "moving"
-frame = 2
+frame = 1
 playing = true
 flip_h = true
 
